@@ -1,0 +1,94 @@
+
+/* General styling */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #dbeafe, #eff6ff, #bfdbfe);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+/* Main container */
+.container {
+    background-color: white;
+    width: 100%;
+    max-width: 650px;
+    padding: 45px;
+    border-radius: 20px;
+    text-align: center;
+    box-shadow: 0 10px 30px rgba(30, 64, 175, 0.12);
+}
+
+/* Main heading */
+h1 {
+    color: #1e40af;
+    font-size: 30px;
+    margin-bottom: 12px;
+}
+
+.subtitle {
+    color: #64748b;
+    margin-bottom: 35px;
+    font-size: 15px;
+}
+
+/* Content section */
+.content {
+    background-color: #f8fafc;
+    padding: 25px;
+    border-radius: 15px;
+}
+
+h2 {
+    color: #1e3a8a;
+    margin-bottom: 20px;
+}
+
+/* Highlight class */
+.highlight {
+    color: #2563eb;
+    background-color: #dbeafe;
+    padding: 10px;
+    border-radius: 8px;
+}
+
+/* Navigation list */
+ul {
+    list-style: none;
+}
+
+li {
+    margin: 12px 0;
+}
+
+li a {
+    display: block;
+    text-decoration: none;
+    background-color: #2563eb;
+    color: white;
+    padding: 14px;
+    border-radius: 10px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+/* Hover effect */
+li a:hover {
+    background-color: #1e3a8a;
+    transform: translateY(-3px);
+}
+
+/* Footer */
+.footer {
+    color: #94a3b8;
+    font-size: 13px;
+    margin-top: 30px;
+}
