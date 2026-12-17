@@ -92,3 +92,33 @@ li a:hover {
     font-size: 13px;
     margin-top: 30px;
 }
+
+/* Profile biodata */
+.biodata {
+    background-color: #f1f5f9;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+/* Table */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+}
+
+th, td {
+    border: 1px solid #cbd5e1;
+    padding: 12px;
+    text-align: center;
+}
+
+th {
+    background-color: #1e40af;
+    color: white;
+}
+
+/* Alternate row colours */
+tr:nth-child(even) {
+    background-color: #dbeafe;
+}
